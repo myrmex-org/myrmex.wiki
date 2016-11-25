@@ -16,4 +16,5 @@
 * Organizing the code of Lambdas
 * Creating a simple API
 * Integration of API Gateway with Lambda
+* Make configuration dynamic
 * Writing a Lager plugin
